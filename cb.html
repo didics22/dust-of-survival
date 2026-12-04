@@ -1,0 +1,10 @@
+﻿<!doctype html><html lang="pt"><meta charset="utf-8"><title>Dust of Survival · a ligar ao Discord…</title>
+<body style="margin:0;background:#0a0510;color:#f3eafc;font:16px Segoe UI,sans-serif;display:flex;align-items:center;justify-content:center;height:100vh;text-align:center">
+<div><h2 style="color:#ff3cc8">A concluir o login…</h2><p id="m">Um momento.</p></div>
+<script>
+// Redirect OAuth permanente: reencaminha o código do Discord para a API que está ativa neste momento (ponteiro assinado).
+fetch('pointer.json?t=' + Date.now()).then(r => r.json()).then(p => {
+  if (!p.api || !/^https:\/\//.test(p.api)) throw 0;
+  location.replace(p.api + '/api/auth/discord/callback' + location.search);
+}).catch(() => { document.getElementById('m').textContent = 'Os servidores estão desligados neste momento. Volta ao launcher e tenta mais tarde.'; });
+</script></body></html>
