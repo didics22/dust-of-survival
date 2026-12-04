@@ -1,0 +1,25 @@
+:root{--p:#b14cff;--pink:#ff3cc8;--bg:#0a0510;--line:#3a2160;--dim:#a899bd}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:#f3eafc;font:16px/1.55 "Segoe UI",system-ui,sans-serif}
+.bg{position:fixed;inset:0;background:radial-gradient(900px 500px at 75% -5%,#4a1a7a 0%,transparent 60%),radial-gradient(700px 500px at 0% 100%,#6a1a5a55 0%,transparent 60%);z-index:-1}
+header{display:flex;align-items:center;gap:12px;padding:14px 24px;border-bottom:1px solid #22123a;font-family:Bahnschrift,"Segoe UI",sans-serif;letter-spacing:1.5px}
+header img{width:40px;height:40px;border-radius:10px;box-shadow:0 0 18px #b14cffaa}
+.tag{margin-left:auto;border:1px solid var(--pink);color:var(--pink);border-radius:20px;padding:2px 12px;font-size:12px}
+main{max-width:1120px;margin:0 auto;padding:24px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;min-height:420px}
+h1{font:800 clamp(38px,6vw,66px)/1.05 Bahnschrift,"Segoe UI",sans-serif;margin:0 0 16px}
+h1 span{background:linear-gradient(90deg,#ff3cc8,#b14cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;gap:16px;text-decoration:none;color:#fff;padding:16px 30px;border-radius:14px;border:1.5px solid #f08cff;background:linear-gradient(135deg,#ff3cc8,#8a1fd8 60%,#5b1fa8);box-shadow:0 0 28px #c32cff88,inset 0 1px 0 #ffffff55;transition:transform .12s,box-shadow .2s;margin:8px 0}
+.btn:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 0 44px #ff3cc8aa,inset 0 1px 0 #ffffff77}
+.btn .ico{font-size:30px}.btn b{display:block;font:800 20px Bahnschrift,"Segoe UI",sans-serif;letter-spacing:1px}.btn small{opacity:.85}
+.note{color:var(--dim);font-size:14px}
+.art img{width:100%;max-width:440px;border-radius:26px;box-shadow:0 0 60px #b14cff88;display:block;margin:auto;animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-8px)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:26px 0}
+.card{background:linear-gradient(180deg,#1a0d2b,#130a1f);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{margin:0 0 8px;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim)}
+.big{font:800 34px Bahnschrift,"Segoe UI",sans-serif}.sub{color:var(--dim);font-size:13px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 26px}.shots img{width:100%;border-radius:14px;border:1px solid var(--line);box-shadow:0 0 30px #00000088}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}ul,ol{margin:0;padding-left:20px}li{margin:4px 0}
+.trust p{color:#d9cbea}.mono{font-family:Consolas,monospace;font-size:13px;word-break:break-all;color:var(--dim)}
+footer{text-align:center;color:var(--dim);padding:30px;font-size:13px}
+@media(max-width:800px){.hero,.shots,.two{grid-template-columns:1fr}.art{order:-1}}
